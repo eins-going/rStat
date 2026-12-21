@@ -1024,6 +1024,9 @@ body {
 .ab-msg { max-width: 30em; margin: 4px 0 6px; font-size: 14.5px; line-height: 1.75; color: #c4c9d1; text-wrap: balance; word-break: keep-all; }
 .ab-card a { font-size: 14px; color: var(--accent); text-decoration: none; }
 .ab-card a:hover { text-decoration: underline; }
+.ab-reg { margin: 12px 0 0; padding: 6px 12px; border: 1px solid var(--line); font-size: 12.5px; color: var(--muted); font-variant-numeric: tabular-nums; word-break: keep-all; }
+.ab-card .ab-reg b { margin: 0 4px; font-size: 12.5px; font-weight: 700; color: var(--text); }
+.ab-reg span { color: var(--faint); }
 @media (max-width: 760px) {
   .brand-wrap { width: 100%; }
   .about-btn { order: 1; height: 28px; padding: 0 10px; font-size: 12px; } /* 폰: 제목 줄 오른쪽에 */
